@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2764EAD3-18F9-68D7-FD65-78402B482DFE}|Library.Tests\\Library.Tests.csproj|c:\\users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\library.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2764EAD3-18F9-68D7-FD65-78402B482DFE}|Library.Tests\\Library.Tests.csproj|solutionrelative:library.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{726C8F1C-AF97-DB43-6048-1186CD6D3F72}|Library.Domain\\Library.Domain.csproj|c:\\users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\library.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{726C8F1C-AF97-DB43-6048-1186CD6D3F72}|Library.Domain\\Library.Domain.csproj|solutionrelative:library.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\Library.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Library.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\Library.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Library.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:08:15.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\Library.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Library.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\livet\\source\\repos\\epita-s1-1-mvc-83370\\Library.Domain\\Class1.cs",
+              "RelativeToolTip": "Library.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:07:13.661Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
