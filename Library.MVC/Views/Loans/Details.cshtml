@@ -1,0 +1,28 @@
+﻿@model Library.Domain.Loan
+
+@{
+    ViewData["Title"] = "Loan Details";
+}
+
+<h1>Loan Details</h1>
+
+<div class="mb-3">
+    <strong>Loan Id:</strong> @Model.Id
+</div>
+<div class="mb-3">
+    <strong>Loan Date:</strong> @Model.LoanDate.ToShortDateString()
+</div>
+<div class="mb-3">
+    <strong>Due Date:</strong> @Model.DueDate.ToShortDateString()
+</div>
+<div class="mb-3">
+    <strong>Returned Date:</strong> @Model.ReturnedDate?.ToShortDateString()
+</div>
+<div class="mb-3">
+    <strong>Member:</strong> @Model.Member?.FullName
+</div>
+<div class="mb-3">
+    <strong>Book:</strong> @Model.Book?.Title by @Model.Book?.Author
+</div>
+
+<a asp-action="Index" class="btn btn-secondary">Back</a>

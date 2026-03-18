@@ -1,0 +1,77 @@
+﻿@model IEnumerable<Library.Domain.Book>
+@{
+    ViewData["Title"] = "Books";
+    var searchString = ViewContext.HttpContext.Request.Query["searchString"].ToString();
+    var categoryFilter = ViewContext.HttpContext.Request.Query["categoryFilter"].ToString();
+    var availabilityFilter = ViewContext.HttpContext.Request.Query["availabilityFilter"].ToString();
+}
+
+<h1>Books</h1>
+
+<form method="get" class="row g-3 mb-3">
+    <div class="col-md-4">
+        <input type="text" name="searchString" value="@searchString" class="form-control" placeholder="Search by Title or Author" />
+    </div>
+    <div class="col-md-3">
+        <select name="categoryFilter" class="form-select">
+            <option value="">-- All Categories --</option>
+            @foreach (var cat in ViewBag.CategoryList as SelectList)
+                {
+                    <option value="@cat.Text" selected="@(cat.Value == categoryFilter ? "selected" : null)">
+                        @cat.Text
+                    </option>
+                }
+            </select>
+    </div>
+    <div class="col-md-3">
+        <select name="availabilityFilter" class="form-select">
+            <option value="">-- All Availability --</option>
+            @foreach (var opt in ViewBag.AvailabilityList as SelectList)
+                {
+                    <option value="@opt.Value" selected="@(opt.Value == availabilityFilter ? "selected" : null)">
+                        @opt.Text
+                    </option>
+                }
+            </select>
+    </div>
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-primary w-100">Filter</button>
+    </div>
+</form>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Availability</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author</td>
+                <td>@book.Category</td>
+                <td>
+                    @if (book.IsAvailable)
+                    {
+                        <span class="badge bg-success">Available</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">On Loan</span>
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@book.Id">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@book.Id">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@book.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,45 @@
+﻿@model IEnumerable<Library.Domain.Loan>
+
+@{
+    ViewData["Title"] = "Loans";
+}
+
+<h1>Loans</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create Invoice</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>LoanDate</th>
+            <th>DueDate</th>
+            <th>ReturnedDate</th>
+            <th>Member</th>
+            <th>Book</th>
+            <th></th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var loan in Model)
+        {
+            <tr>
+                <td>@loan.Id</td>
+                <td>@loan.LoanDate.ToShortDateString()</td>
+                <td>@loan.DueDate.ToShortDateString()</td>
+                <td>@loan.ReturnedDate?.ToShortDateString()</td>
+                <td>@loan.Member?.FullName</td>
+                <td>@loan.Book?.Title by @loan.Book?.Author</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@loan.Id" class="btn btn-sm btn-info">Details</a>
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@loan.Id" class="btn btn-sm btn-info">Edit</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
